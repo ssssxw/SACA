@@ -1,0 +1,796 @@
+{
+  "total_clips": 157,
+  "group_normalized": 157,
+  "fallback": 0,
+  "label_distribution": {
+    "overall_pitch": {
+      "normal": 68,
+      "high": 40,
+      "low": 48,
+      "unknown": 1
+    },
+    "overall_energy": {
+      "normal": 62,
+      "high": 44,
+      "low": 50,
+      "unknown": 1
+    },
+    "overall_jitter": {
+      "normal": 69,
+      "high": 44,
+      "low": 43,
+      "unknown": 1
+    },
+    "overall_shimmer": {
+      "normal": 61,
+      "high": 48,
+      "low": 47,
+      "unknown": 1
+    },
+    "overall_hnr": {
+      "normal": 65,
+      "low": 46,
+      "high": 45,
+      "unknown": 1
+    },
+    "overall_speech_rate": {
+      "low": 52,
+      "normal": 71,
+      "high": 34
+    }
+  },
+  "group_summary": {
+    "bol_jennifer_lawrence": {
+      "size": 6,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 28.155,
+        "std": 3.346542992402758,
+        "count": 6
+      },
+      "overall_energy": {
+        "mean": 0.7566666666666667,
+        "std": 0.2355136231020759,
+        "count": 6
+      },
+      "overall_jitter": {
+        "mean": 0.023183333333333334,
+        "std": 0.006747567462920743,
+        "count": 6
+      },
+      "overall_shimmer": {
+        "mean": 0.9859499999999999,
+        "std": 0.14586475585281045,
+        "count": 6
+      },
+      "overall_hnr": {
+        "mean": 4.381666666666667,
+        "std": 0.5205541918635048,
+        "count": 6
+      },
+      "overall_speech_rate": {
+        "mean": 1.8233333333333333,
+        "std": 1.4427982071886096,
+        "count": 6
+      }
+    },
+    "bol_channing_tatum": {
+      "size": 8,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 23.625,
+        "std": 2.5014452965093144,
+        "count": 8
+      },
+      "overall_energy": {
+        "mean": 0.5387500000000001,
+        "std": 0.148846757246697,
+        "count": 8
+      },
+      "overall_jitter": {
+        "mean": 0.0237,
+        "std": 0.008838390286536506,
+        "count": 8
+      },
+      "overall_shimmer": {
+        "mean": 1.0595750000000002,
+        "std": 0.10783945408403575,
+        "count": 8
+      },
+      "overall_hnr": {
+        "mean": 3.5949999999999998,
+        "std": 0.5160841570353203,
+        "count": 8
+      },
+      "overall_speech_rate": {
+        "mean": 1.4224999999999999,
+        "std": 0.9489505481620963,
+        "count": 8
+      }
+    },
+    "bol_adele": {
+      "size": 7,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 22.147142857142853,
+        "std": 2.8071617592965925,
+        "count": 7
+      },
+      "overall_energy": {
+        "mean": 0.42428571428571427,
+        "std": 0.17261297197846426,
+        "count": 7
+      },
+      "overall_jitter": {
+        "mean": 0.02104285714285714,
+        "std": 0.00533630869386231,
+        "count": 7
+      },
+      "overall_shimmer": {
+        "mean": 0.9279857142857144,
+        "std": 0.11955341105647338,
+        "count": 7
+      },
+      "overall_hnr": {
+        "mean": 3.481428571428571,
+        "std": 0.256737776173055,
+        "count": 7
+      },
+      "overall_speech_rate": {
+        "mean": 2.2600000000000002,
+        "std": 2.6528161137427775,
+        "count": 7
+      }
+    },
+    "bol_emma_stone": {
+      "size": 3,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 30.613333333333333,
+        "std": 7.043084078252462,
+        "count": 3
+      },
+      "overall_energy": {
+        "mean": 0.8633333333333333,
+        "std": 0.44970360609331705,
+        "count": 3
+      },
+      "overall_jitter": {
+        "mean": 0.03153333333333334,
+        "std": 0.011755991380284918,
+        "count": 3
+      },
+      "overall_shimmer": {
+        "mean": 1.0973333333333335,
+        "std": 0.0932314503444698,
+        "count": 3
+      },
+      "overall_hnr": {
+        "mean": 4.836666666666667,
+        "std": 0.7457434768962675,
+        "count": 3
+      },
+      "overall_speech_rate": {
+        "mean": 0.9866666666666667,
+        "std": 0.38070110760717957,
+        "count": 3
+      }
+    },
+    "bol_scarlett_johansson": {
+      "size": 6,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 27.111666666666665,
+        "std": 3.6177364009372854,
+        "count": 6
+      },
+      "overall_energy": {
+        "mean": 0.6666666666666666,
+        "std": 0.1326147302024427,
+        "count": 6
+      },
+      "overall_jitter": {
+        "mean": 0.01966666666666667,
+        "std": 0.006252892663932963,
+        "count": 6
+      },
+      "overall_shimmer": {
+        "mean": 1.0525333333333333,
+        "std": 0.12763959678198086,
+        "count": 6
+      },
+      "overall_hnr": {
+        "mean": 3.918333333333333,
+        "std": 0.7785991694489963,
+        "count": 6
+      },
+      "overall_speech_rate": {
+        "mean": 1.1383333333333334,
+        "std": 0.981334125905477,
+        "count": 6
+      }
+    },
+    "bol_melissa_mccarthy": {
+      "size": 6,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 36.39666666666666,
+        "std": 5.707530697829549,
+        "count": 6
+      },
+      "overall_energy": {
+        "mean": 1.0799999999999998,
+        "std": 0.33935232428848927,
+        "count": 6
+      },
+      "overall_jitter": {
+        "mean": 0.02105,
+        "std": 0.007765758172902372,
+        "count": 6
+      },
+      "overall_shimmer": {
+        "mean": 1.2092666666666665,
+        "std": 0.1427924040930282,
+        "count": 6
+      },
+      "overall_hnr": {
+        "mean": 4.331666666666666,
+        "std": 1.0883825920450338,
+        "count": 6
+      },
+      "overall_speech_rate": {
+        "mean": 1.275,
+        "std": 1.2291257055321883,
+        "count": 6
+      }
+    },
+    "bol_nicole_kidman": {
+      "size": 2,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 21.235,
+        "std": 1.2232947314527276,
+        "count": 2
+      },
+      "overall_energy": {
+        "mean": 0.35,
+        "std": 0.014142135623730925,
+        "count": 2
+      },
+      "overall_jitter": {
+        "mean": 0.02095,
+        "std": 0.004596194077712558,
+        "count": 2
+      },
+      "overall_shimmer": {
+        "mean": 0.91205,
+        "std": 0.06823580438450186,
+        "count": 2
+      },
+      "overall_hnr": {
+        "mean": 3.38,
+        "std": 0.1555634918610406,
+        "count": 2
+      },
+      "overall_speech_rate": {
+        "mean": 0.38,
+        "std": 0.36769552621700474,
+        "count": 2
+      }
+    },
+    "bol_tina_fey": {
+      "size": 11,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 30.50272727272727,
+        "std": 4.212692941359698,
+        "count": 11
+      },
+      "overall_energy": {
+        "mean": 0.660909090909091,
+        "std": 0.16176863388522172,
+        "count": 11
+      },
+      "overall_jitter": {
+        "mean": 0.01916363636363637,
+        "std": 0.0052960877498909945,
+        "count": 11
+      },
+      "overall_shimmer": {
+        "mean": 1.114372727272727,
+        "std": 0.12593525392763608,
+        "count": 11
+      },
+      "overall_hnr": {
+        "mean": 4.437272727272727,
+        "std": 1.805846565514861,
+        "count": 11
+      },
+      "overall_speech_rate": {
+        "mean": 0.9263636363636363,
+        "std": 0.6084944161990762,
+        "count": 11
+      }
+    },
+    "bol_julie_bowen": {
+      "size": 4,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 31.1425,
+        "std": 6.157858799940122,
+        "count": 4
+      },
+      "overall_energy": {
+        "mean": 0.6849999999999999,
+        "std": 0.18663690238892558,
+        "count": 4
+      },
+      "overall_jitter": {
+        "mean": 0.01945,
+        "std": 0.0027086281890777598,
+        "count": 4
+      },
+      "overall_shimmer": {
+        "mean": 0.9618,
+        "std": 0.08219590419641766,
+        "count": 4
+      },
+      "overall_hnr": {
+        "mean": 4.9925,
+        "std": 1.1362034735615507,
+        "count": 4
+      },
+      "overall_speech_rate": {
+        "mean": 0.6825,
+        "std": 0.5736070083253866,
+        "count": 4
+      }
+    },
+    "bol_kate_hudson": {
+      "size": 16,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 21.901874999999997,
+        "std": 4.0194630134716585,
+        "count": 16
+      },
+      "overall_energy": {
+        "mean": 0.599375,
+        "std": 0.2077969762372238,
+        "count": 16
+      },
+      "overall_jitter": {
+        "mean": 0.02145625,
+        "std": 0.006090097837199881,
+        "count": 16
+      },
+      "overall_shimmer": {
+        "mean": 1.5512437500000003,
+        "std": 0.45062403985103444,
+        "count": 16
+      },
+      "overall_hnr": {
+        "mean": 1.6881249999999999,
+        "std": 0.745700733091589,
+        "count": 16
+      },
+      "overall_speech_rate": {
+        "mean": 0.9824999999999999,
+        "std": 0.8308830643758884,
+        "count": 16
+      }
+    },
+    "bol_heidi_klum": {
+      "size": 13,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 31.99230769230769,
+        "std": 6.924879245452773,
+        "count": 13
+      },
+      "overall_energy": {
+        "mean": 0.879230769230769,
+        "std": 0.2950554054880071,
+        "count": 13
+      },
+      "overall_jitter": {
+        "mean": 0.02463076923076923,
+        "std": 0.008857895217957124,
+        "count": 13
+      },
+      "overall_shimmer": {
+        "mean": 1.1687769230769232,
+        "std": 0.23527698624474572,
+        "count": 13
+      },
+      "overall_hnr": {
+        "mean": 3.694615384615385,
+        "std": 0.7081503534398066,
+        "count": 13
+      },
+      "overall_speech_rate": {
+        "mean": 2.453846153846154,
+        "std": 2.6910454550277745,
+        "count": 13
+      }
+    },
+    "bol_kerry_washington": {
+      "size": 5,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 27.812,
+        "std": 4.287454956031608,
+        "count": 5
+      },
+      "overall_energy": {
+        "mean": 0.6699999999999999,
+        "std": 0.15411035007422444,
+        "count": 5
+      },
+      "overall_jitter": {
+        "mean": 0.01494,
+        "std": 0.004983272017460014,
+        "count": 5
+      },
+      "overall_shimmer": {
+        "mean": 1.03394,
+        "std": 0.07322914720246301,
+        "count": 5
+      },
+      "overall_hnr": {
+        "mean": 3.694,
+        "std": 1.2371054926723106,
+        "count": 5
+      },
+      "overall_speech_rate": {
+        "mean": 0.7859999999999999,
+        "std": 0.3429723020886672,
+        "count": 5
+      }
+    },
+    "bol_vince_vaughn": {
+      "size": 3,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 20.26,
+        "std": 2.9495931922894045,
+        "count": 3
+      },
+      "overall_energy": {
+        "mean": 0.5,
+        "std": 0.1734935157289747,
+        "count": 3
+      },
+      "overall_jitter": {
+        "mean": 0.013300000000000001,
+        "std": 0.0037242448899072154,
+        "count": 3
+      },
+      "overall_shimmer": {
+        "mean": 0.9338000000000001,
+        "std": 0.10800837930457068,
+        "count": 3
+      },
+      "overall_hnr": {
+        "mean": 2.43,
+        "std": 0.26229754097208,
+        "count": 3
+      },
+      "overall_speech_rate": {
+        "mean": 0.7033333333333335,
+        "std": 0.6819335255971313,
+        "count": 3
+      }
+    },
+    "bol_julianne_moore": {
+      "size": 9,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 30.321111111111108,
+        "std": 8.39815373228611,
+        "count": 9
+      },
+      "overall_energy": {
+        "mean": 0.6911111111111111,
+        "std": 0.3073452636874548,
+        "count": 9
+      },
+      "overall_jitter": {
+        "mean": 0.016744444444444444,
+        "std": 0.004180643225363506,
+        "count": 9
+      },
+      "overall_shimmer": {
+        "mean": 1.0232777777777775,
+        "std": 0.09618020557497499,
+        "count": 9
+      },
+      "overall_hnr": {
+        "mean": 5.151111111111111,
+        "std": 2.3601718393182964,
+        "count": 9
+      },
+      "overall_speech_rate": {
+        "mean": 2.488888888888889,
+        "std": 1.805245443453912,
+        "count": 9
+      }
+    },
+    "bol_lena_dunham": {
+      "size": 4,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 30.0075,
+        "std": 8.83806681350622,
+        "count": 4
+      },
+      "overall_energy": {
+        "mean": 0.7575000000000001,
+        "std": 0.38160843806184375,
+        "count": 4
+      },
+      "overall_jitter": {
+        "mean": 0.030000000000000002,
+        "std": 0.008491956979008626,
+        "count": 4
+      },
+      "overall_shimmer": {
+        "mean": 1.4748,
+        "std": 0.2622734959287093,
+        "count": 4
+      },
+      "overall_hnr": {
+        "mean": 3.095,
+        "std": 2.325460527866828,
+        "count": 4
+      },
+      "overall_speech_rate": {
+        "mean": 0.99,
+        "std": 0.5574346000503856,
+        "count": 4
+      }
+    },
+    "bol_russell_crowe": {
+      "size": 16,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 24.595625,
+        "std": 3.530144413948717,
+        "count": 16
+      },
+      "overall_energy": {
+        "mean": 0.6537499999999999,
+        "std": 0.1773461774797153,
+        "count": 16
+      },
+      "overall_jitter": {
+        "mean": 0.02161875,
+        "std": 0.00644610670611856,
+        "count": 16
+      },
+      "overall_shimmer": {
+        "mean": 1.03250625,
+        "std": 0.06744568648179067,
+        "count": 16
+      },
+      "overall_hnr": {
+        "mean": 3.90125,
+        "std": 0.6760658251975173,
+        "count": 16
+      },
+      "overall_speech_rate": {
+        "mean": 2.13875,
+        "std": 2.723401977919039,
+        "count": 16
+      }
+    },
+    "bol_emily_blunt": {
+      "size": 8,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 33.60142857142857,
+        "std": 6.5731129828806605,
+        "count": 7
+      },
+      "overall_energy": {
+        "mean": 0.9657142857142856,
+        "std": 0.41536558767978293,
+        "count": 7
+      },
+      "overall_jitter": {
+        "mean": 0.019771428571428572,
+        "std": 0.003693108124472883,
+        "count": 7
+      },
+      "overall_shimmer": {
+        "mean": 1.0530428571428572,
+        "std": 0.13142410810226635,
+        "count": 7
+      },
+      "overall_hnr": {
+        "mean": 4.311428571428571,
+        "std": 0.868512685983507,
+        "count": 7
+      },
+      "overall_speech_rate": {
+        "mean": 2.39,
+        "std": 2.1577766334817885,
+        "count": 8
+      }
+    },
+    "bol_megyn_kelly": {
+      "size": 9,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 33.808888888888895,
+        "std": 3.5489309814521772,
+        "count": 9
+      },
+      "overall_energy": {
+        "mean": 0.8233333333333334,
+        "std": 0.17564168070250294,
+        "count": 9
+      },
+      "overall_jitter": {
+        "mean": 0.02305555555555556,
+        "std": 0.007318830355854533,
+        "count": 9
+      },
+      "overall_shimmer": {
+        "mean": 1.0944111111111112,
+        "std": 0.08785012015422122,
+        "count": 9
+      },
+      "overall_hnr": {
+        "mean": 5.477777777777778,
+        "std": 0.8380897591812254,
+        "count": 9
+      },
+      "overall_speech_rate": {
+        "mean": 1.0333333333333332,
+        "std": 0.6819090848492928,
+        "count": 9
+      }
+    },
+    "bol_alec_baldwin": {
+      "size": 4,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 25.069999999999997,
+        "std": 2.2679065236468636,
+        "count": 4
+      },
+      "overall_energy": {
+        "mean": 0.48,
+        "std": 0.1498888477061141,
+        "count": 4
+      },
+      "overall_jitter": {
+        "mean": 0.020625,
+        "std": 0.0022396056200441493,
+        "count": 4
+      },
+      "overall_shimmer": {
+        "mean": 1.084275,
+        "std": 0.05673925008316546,
+        "count": 4
+      },
+      "overall_hnr": {
+        "mean": 3.5625,
+        "std": 0.8236655874807444,
+        "count": 4
+      },
+      "overall_speech_rate": {
+        "mean": 1.2075,
+        "std": 0.6296758425306364,
+        "count": 4
+      }
+    },
+    "bol_gal_gadot": {
+      "size": 10,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 33.167,
+        "std": 4.46044853250333,
+        "count": 10
+      },
+      "overall_energy": {
+        "mean": 0.759,
+        "std": 0.23960383970212165,
+        "count": 10
+      },
+      "overall_jitter": {
+        "mean": 0.02049,
+        "std": 0.003982587098859233,
+        "count": 10
+      },
+      "overall_shimmer": {
+        "mean": 1.06384,
+        "std": 0.07003264635550734,
+        "count": 10
+      },
+      "overall_hnr": {
+        "mean": 5.103000000000001,
+        "std": 1.0282676910437496,
+        "count": 10
+      },
+      "overall_speech_rate": {
+        "mean": 1.194,
+        "std": 0.8312400375342853,
+        "count": 10
+      }
+    },
+    "bol_halle_berry": {
+      "size": 4,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 34.56,
+        "std": 1.5383974345619098,
+        "count": 4
+      },
+      "overall_energy": {
+        "mean": 0.9075,
+        "std": 0.1592430008927656,
+        "count": 4
+      },
+      "overall_jitter": {
+        "mean": 0.019225000000000003,
+        "std": 0.005723271209136725,
+        "count": 4
+      },
+      "overall_shimmer": {
+        "mean": 1.1717250000000001,
+        "std": 0.22998693259980374,
+        "count": 4
+      },
+      "overall_hnr": {
+        "mean": 5.0525,
+        "std": 0.8902200102596363,
+        "count": 4
+      },
+      "overall_speech_rate": {
+        "mean": 0.7124999999999999,
+        "std": 0.5929797635670209,
+        "count": 4
+      }
+    },
+    "bol_margot_robbie": {
+      "size": 2,
+      "method": "group",
+      "overall_pitch": {
+        "mean": 34.260000000000005,
+        "std": 1.6546298679765186,
+        "count": 2
+      },
+      "overall_energy": {
+        "mean": 0.9450000000000001,
+        "std": 0.12020815280171311,
+        "count": 2
+      },
+      "overall_jitter": {
+        "mean": 0.025,
+        "std": 0.002969848480983499,
+        "count": 2
+      },
+      "overall_shimmer": {
+        "mean": 1.03655,
+        "std": 0.023263813101037364,
+        "count": 2
+      },
+      "overall_hnr": {
+        "mean": 5.414999999999999,
+        "std": 0.14849242404917495,
+        "count": 2
+      },
+      "overall_speech_rate": {
+        "mean": 1.315,
+        "std": 0.10606601717798207,
+        "count": 2
+      }
+    },
+    "bol_matt_damon": {
+      "size": 1,
+      "method": "group"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "total_in_metadata": 157,
+  "success": 157,
+  "failed": 0,
+  "whisper_model": "large-v3",
+  "label_distribution": {
+    "deceptive": 99,
+    "truthful": 58
+  },
+  "dataset_distribution": {
+    "bol": 157
+  },
+  "normalization_groups": {
+    "bol_jennifer_lawrence": 6,
+    "bol_channing_tatum": 8,
+    "bol_adele": 7,
+    "bol_emma_stone": 3,
+    "bol_scarlett_johansson": 6,
+    "bol_melissa_mccarthy": 6,
+    "bol_nicole_kidman": 2,
+    "bol_tina_fey": 11,
+    "bol_julie_bowen": 4,
+    "bol_kate_hudson": 16,
+    "bol_heidi_klum": 13,
+    "bol_kerry_washington": 5,
+    "bol_vince_vaughn": 3,
+    "bol_julianne_moore": 9,
+    "bol_lena_dunham": 4,
+    "bol_russell_crowe": 16,
+    "bol_emily_blunt": 8,
+    "bol_megyn_kelly": 9,
+    "bol_alec_baldwin": 4,
+    "bol_gal_gadot": 10,
+    "bol_halle_berry": 4,
+    "bol_margot_robbie": 2,
+    "bol_matt_damon": 1
+  }
+}
